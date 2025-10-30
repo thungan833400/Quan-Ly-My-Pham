@@ -1,0 +1,73 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v6.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v6.0": {
+      "QuanLyMyPham_GUI/1.0.0": {
+        "dependencies": {
+          "QuanLyMyPham_BLL": "1.0.0",
+          "QuanLyMyPham_DTO": "1.0.0"
+        },
+        "runtime": {
+          "QuanLyMyPham_GUI.dll": {}
+        }
+      },
+      "QuanLyMyPham_BLL/1.0.0": {
+        "dependencies": {
+          "QuanLyMyPham_DAL": "1.0.0",
+          "QuanLyMyPham_DTO": "1.0.0"
+        },
+        "runtime": {
+          "QuanLyMyPham_BLL.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "QuanLyMyPham_DAL/1.0.0": {
+        "dependencies": {
+          "QuanLyMyPham_DTO": "1.0.0"
+        },
+        "runtime": {
+          "QuanLyMyPham_DAL.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "QuanLyMyPham_DTO/1.0.0": {
+        "runtime": {
+          "QuanLyMyPham_DTO.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "QuanLyMyPham_GUI/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "QuanLyMyPham_BLL/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "QuanLyMyPham_DAL/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "QuanLyMyPham_DTO/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

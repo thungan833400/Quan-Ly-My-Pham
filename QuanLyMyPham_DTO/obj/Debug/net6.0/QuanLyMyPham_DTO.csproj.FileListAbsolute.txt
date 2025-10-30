@@ -1,0 +1,33 @@
+C:\Users\ThuNgan\OneDrive\Desktop\NHOM14\QuanLyMyPham\QuanLyMyPham_DTO\bin\Debug\net6.0\QuanLyMyPham_DTO.deps.json
+C:\Users\ThuNgan\OneDrive\Desktop\NHOM14\QuanLyMyPham\QuanLyMyPham_DTO\bin\Debug\net6.0\QuanLyMyPham_DTO.dll
+C:\Users\ThuNgan\OneDrive\Desktop\NHOM14\QuanLyMyPham\QuanLyMyPham_DTO\bin\Debug\net6.0\QuanLyMyPham_DTO.pdb
+C:\Users\ThuNgan\OneDrive\Desktop\NHOM14\QuanLyMyPham\QuanLyMyPham_DTO\obj\Debug\net6.0\QuanLyMyPham_DTO.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ThuNgan\OneDrive\Desktop\NHOM14\QuanLyMyPham\QuanLyMyPham_DTO\obj\Debug\net6.0\QuanLyMyPham_DTO.AssemblyInfoInputs.cache
+C:\Users\ThuNgan\OneDrive\Desktop\NHOM14\QuanLyMyPham\QuanLyMyPham_DTO\obj\Debug\net6.0\QuanLyMyPham_DTO.AssemblyInfo.cs
+C:\Users\ThuNgan\OneDrive\Desktop\NHOM14\QuanLyMyPham\QuanLyMyPham_DTO\obj\Debug\net6.0\QuanLyMyPham_DTO.csproj.CoreCompileInputs.cache
+C:\Users\ThuNgan\OneDrive\Desktop\NHOM14\QuanLyMyPham\QuanLyMyPham_DTO\obj\Debug\net6.0\QuanLyMyPham_DTO.dll
+C:\Users\ThuNgan\OneDrive\Desktop\NHOM14\QuanLyMyPham\QuanLyMyPham_DTO\obj\Debug\net6.0\refint\QuanLyMyPham_DTO.dll
+C:\Users\ThuNgan\OneDrive\Desktop\NHOM14\QuanLyMyPham\QuanLyMyPham_DTO\obj\Debug\net6.0\QuanLyMyPham_DTO.pdb
+C:\Users\ThuNgan\OneDrive\Desktop\NHOM14\QuanLyMyPham\QuanLyMyPham_DTO\obj\Debug\net6.0\ref\QuanLyMyPham_DTO.dll
+C:\Users\admin\Downloads\QuanLyMyPham\QuanLyMyPham_DTO\bin\Debug\net6.0\QuanLyMyPham_DTO.deps.json
+C:\Users\admin\Downloads\QuanLyMyPham\QuanLyMyPham_DTO\bin\Debug\net6.0\QuanLyMyPham_DTO.dll
+C:\Users\admin\Downloads\QuanLyMyPham\QuanLyMyPham_DTO\bin\Debug\net6.0\QuanLyMyPham_DTO.pdb
+C:\Users\admin\Downloads\QuanLyMyPham\QuanLyMyPham_DTO\obj\Debug\net6.0\QuanLyMyPham_DTO.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\admin\Downloads\QuanLyMyPham\QuanLyMyPham_DTO\obj\Debug\net6.0\QuanLyMyPham_DTO.AssemblyInfoInputs.cache
+C:\Users\admin\Downloads\QuanLyMyPham\QuanLyMyPham_DTO\obj\Debug\net6.0\QuanLyMyPham_DTO.AssemblyInfo.cs
+C:\Users\admin\Downloads\QuanLyMyPham\QuanLyMyPham_DTO\obj\Debug\net6.0\QuanLyMyPham_DTO.csproj.CoreCompileInputs.cache
+C:\Users\admin\Downloads\QuanLyMyPham\QuanLyMyPham_DTO\obj\Debug\net6.0\QuanLyMyPham_DTO.dll
+C:\Users\admin\Downloads\QuanLyMyPham\QuanLyMyPham_DTO\obj\Debug\net6.0\refint\QuanLyMyPham_DTO.dll
+C:\Users\admin\Downloads\QuanLyMyPham\QuanLyMyPham_DTO\obj\Debug\net6.0\QuanLyMyPham_DTO.pdb
+C:\Users\admin\Downloads\QuanLyMyPham\QuanLyMyPham_DTO\obj\Debug\net6.0\ref\QuanLyMyPham_DTO.dll
+C:\Users\ThuNgan\OneDrive\Desktop\HDT\Nhóm14\QuanLyMyPham (1)\QuanLyMyPham_DTO\bin\Debug\net6.0\QuanLyMyPham_DTO.deps.json
+C:\Users\ThuNgan\OneDrive\Desktop\HDT\Nhóm14\QuanLyMyPham (1)\QuanLyMyPham_DTO\bin\Debug\net6.0\QuanLyMyPham_DTO.dll
+C:\Users\ThuNgan\OneDrive\Desktop\HDT\Nhóm14\QuanLyMyPham (1)\QuanLyMyPham_DTO\bin\Debug\net6.0\QuanLyMyPham_DTO.pdb
+C:\Users\ThuNgan\OneDrive\Desktop\HDT\Nhóm14\QuanLyMyPham (1)\QuanLyMyPham_DTO\obj\Debug\net6.0\QuanLyMyPham_DTO.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ThuNgan\OneDrive\Desktop\HDT\Nhóm14\QuanLyMyPham (1)\QuanLyMyPham_DTO\obj\Debug\net6.0\QuanLyMyPham_DTO.AssemblyInfoInputs.cache
+C:\Users\ThuNgan\OneDrive\Desktop\HDT\Nhóm14\QuanLyMyPham (1)\QuanLyMyPham_DTO\obj\Debug\net6.0\QuanLyMyPham_DTO.AssemblyInfo.cs
+C:\Users\ThuNgan\OneDrive\Desktop\HDT\Nhóm14\QuanLyMyPham (1)\QuanLyMyPham_DTO\obj\Debug\net6.0\QuanLyMyPham_DTO.csproj.CoreCompileInputs.cache
+C:\Users\ThuNgan\OneDrive\Desktop\HDT\Nhóm14\QuanLyMyPham (1)\QuanLyMyPham_DTO\obj\Debug\net6.0\QuanLyMyPham_DTO.dll
+C:\Users\ThuNgan\OneDrive\Desktop\HDT\Nhóm14\QuanLyMyPham (1)\QuanLyMyPham_DTO\obj\Debug\net6.0\refint\QuanLyMyPham_DTO.dll
+C:\Users\ThuNgan\OneDrive\Desktop\HDT\Nhóm14\QuanLyMyPham (1)\QuanLyMyPham_DTO\obj\Debug\net6.0\QuanLyMyPham_DTO.pdb
+C:\Users\ThuNgan\OneDrive\Desktop\HDT\Nhóm14\QuanLyMyPham (1)\QuanLyMyPham_DTO\obj\Debug\net6.0\ref\QuanLyMyPham_DTO.dll

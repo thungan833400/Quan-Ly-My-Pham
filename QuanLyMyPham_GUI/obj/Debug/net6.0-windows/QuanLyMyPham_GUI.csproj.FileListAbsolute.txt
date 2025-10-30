@@ -1,0 +1,75 @@
+C:\Users\ThuNgan\OneDrive\Desktop\NHOM14\QuanLyMyPham\QuanLyMyPham_GUI\bin\Debug\net6.0-windows\QuanLyMyPham_GUI.exe
+C:\Users\ThuNgan\OneDrive\Desktop\NHOM14\QuanLyMyPham\QuanLyMyPham_GUI\bin\Debug\net6.0-windows\QuanLyMyPham_GUI.deps.json
+C:\Users\ThuNgan\OneDrive\Desktop\NHOM14\QuanLyMyPham\QuanLyMyPham_GUI\bin\Debug\net6.0-windows\QuanLyMyPham_GUI.runtimeconfig.json
+C:\Users\ThuNgan\OneDrive\Desktop\NHOM14\QuanLyMyPham\QuanLyMyPham_GUI\bin\Debug\net6.0-windows\QuanLyMyPham_GUI.dll
+C:\Users\ThuNgan\OneDrive\Desktop\NHOM14\QuanLyMyPham\QuanLyMyPham_GUI\bin\Debug\net6.0-windows\QuanLyMyPham_GUI.pdb
+C:\Users\ThuNgan\OneDrive\Desktop\NHOM14\QuanLyMyPham\QuanLyMyPham_GUI\bin\Debug\net6.0-windows\QuanLyMyPham_BLL.dll
+C:\Users\ThuNgan\OneDrive\Desktop\NHOM14\QuanLyMyPham\QuanLyMyPham_GUI\bin\Debug\net6.0-windows\QuanLyMyPham_DAL.dll
+C:\Users\ThuNgan\OneDrive\Desktop\NHOM14\QuanLyMyPham\QuanLyMyPham_GUI\bin\Debug\net6.0-windows\QuanLyMyPham_DTO.dll
+C:\Users\ThuNgan\OneDrive\Desktop\NHOM14\QuanLyMyPham\QuanLyMyPham_GUI\bin\Debug\net6.0-windows\QuanLyMyPham_BLL.pdb
+C:\Users\ThuNgan\OneDrive\Desktop\NHOM14\QuanLyMyPham\QuanLyMyPham_GUI\bin\Debug\net6.0-windows\QuanLyMyPham_DTO.pdb
+C:\Users\ThuNgan\OneDrive\Desktop\NHOM14\QuanLyMyPham\QuanLyMyPham_GUI\bin\Debug\net6.0-windows\QuanLyMyPham_DAL.pdb
+C:\Users\ThuNgan\OneDrive\Desktop\NHOM14\QuanLyMyPham\QuanLyMyPham_GUI\obj\Debug\net6.0-windows\QuanLyMyPham_GUI.csproj.AssemblyReference.cache
+C:\Users\ThuNgan\OneDrive\Desktop\NHOM14\QuanLyMyPham\QuanLyMyPham_GUI\obj\Debug\net6.0-windows\QuanLyMyPham_GUI.csproj.GenerateResource.cache
+C:\Users\ThuNgan\OneDrive\Desktop\NHOM14\QuanLyMyPham\QuanLyMyPham_GUI\obj\Debug\net6.0-windows\QuanLyMyPham_GUI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ThuNgan\OneDrive\Desktop\NHOM14\QuanLyMyPham\QuanLyMyPham_GUI\obj\Debug\net6.0-windows\QuanLyMyPham_GUI.AssemblyInfoInputs.cache
+C:\Users\ThuNgan\OneDrive\Desktop\NHOM14\QuanLyMyPham\QuanLyMyPham_GUI\obj\Debug\net6.0-windows\QuanLyMyPham_GUI.AssemblyInfo.cs
+C:\Users\ThuNgan\OneDrive\Desktop\NHOM14\QuanLyMyPham\QuanLyMyPham_GUI\obj\Debug\net6.0-windows\QuanLyMyPham_GUI.csproj.CoreCompileInputs.cache
+C:\Users\ThuNgan\OneDrive\Desktop\NHOM14\QuanLyMyPham\QuanLyMyPham_GUI\obj\Debug\net6.0-windows\QuanLyMy.6CA1FFA6.Up2Date
+C:\Users\ThuNgan\OneDrive\Desktop\NHOM14\QuanLyMyPham\QuanLyMyPham_GUI\obj\Debug\net6.0-windows\QuanLyMyPham_GUI.dll
+C:\Users\ThuNgan\OneDrive\Desktop\NHOM14\QuanLyMyPham\QuanLyMyPham_GUI\obj\Debug\net6.0-windows\refint\QuanLyMyPham_GUI.dll
+C:\Users\ThuNgan\OneDrive\Desktop\NHOM14\QuanLyMyPham\QuanLyMyPham_GUI\obj\Debug\net6.0-windows\QuanLyMyPham_GUI.pdb
+C:\Users\ThuNgan\OneDrive\Desktop\NHOM14\QuanLyMyPham\QuanLyMyPham_GUI\obj\Debug\net6.0-windows\QuanLyMyPham_GUI.genruntimeconfig.cache
+C:\Users\ThuNgan\OneDrive\Desktop\NHOM14\QuanLyMyPham\QuanLyMyPham_GUI\obj\Debug\net6.0-windows\ref\QuanLyMyPham_GUI.dll
+C:\Users\ThuNgan\OneDrive\Desktop\Nhom14\QuanLyMyPham\QuanLyMyPham_GUI\bin\Debug\net6.0-windows\DuLieuQuanLy.xml
+C:\Users\ThuNgan\OneDrive\Desktop\Nhom14\QuanLyMyPham\QuanLyMyPham_GUI\obj\Debug\net6.0-windows\QuanLyMyPham_GUI.QuanLy.resources
+C:\Users\admin\Downloads\QuanLyMyPham\QuanLyMyPham_GUI\bin\Debug\net6.0-windows\DuLieuQuanLy.xml
+C:\Users\admin\Downloads\QuanLyMyPham\QuanLyMyPham_GUI\bin\Debug\net6.0-windows\QuanLyMyPham_GUI.exe
+C:\Users\admin\Downloads\QuanLyMyPham\QuanLyMyPham_GUI\bin\Debug\net6.0-windows\QuanLyMyPham_GUI.deps.json
+C:\Users\admin\Downloads\QuanLyMyPham\QuanLyMyPham_GUI\bin\Debug\net6.0-windows\QuanLyMyPham_GUI.runtimeconfig.json
+C:\Users\admin\Downloads\QuanLyMyPham\QuanLyMyPham_GUI\bin\Debug\net6.0-windows\QuanLyMyPham_GUI.dll
+C:\Users\admin\Downloads\QuanLyMyPham\QuanLyMyPham_GUI\bin\Debug\net6.0-windows\QuanLyMyPham_GUI.pdb
+C:\Users\admin\Downloads\QuanLyMyPham\QuanLyMyPham_GUI\bin\Debug\net6.0-windows\QuanLyMyPham_BLL.dll
+C:\Users\admin\Downloads\QuanLyMyPham\QuanLyMyPham_GUI\bin\Debug\net6.0-windows\QuanLyMyPham_DAL.dll
+C:\Users\admin\Downloads\QuanLyMyPham\QuanLyMyPham_GUI\bin\Debug\net6.0-windows\QuanLyMyPham_DTO.dll
+C:\Users\admin\Downloads\QuanLyMyPham\QuanLyMyPham_GUI\bin\Debug\net6.0-windows\QuanLyMyPham_BLL.pdb
+C:\Users\admin\Downloads\QuanLyMyPham\QuanLyMyPham_GUI\bin\Debug\net6.0-windows\QuanLyMyPham_DTO.pdb
+C:\Users\admin\Downloads\QuanLyMyPham\QuanLyMyPham_GUI\bin\Debug\net6.0-windows\QuanLyMyPham_DAL.pdb
+C:\Users\admin\Downloads\QuanLyMyPham\QuanLyMyPham_GUI\obj\Debug\net6.0-windows\QuanLyMyPham_GUI.csproj.AssemblyReference.cache
+C:\Users\admin\Downloads\QuanLyMyPham\QuanLyMyPham_GUI\obj\Debug\net6.0-windows\QuanLyMyPham_GUI.QuanLy.resources
+C:\Users\admin\Downloads\QuanLyMyPham\QuanLyMyPham_GUI\obj\Debug\net6.0-windows\QuanLyMyPham_GUI.csproj.GenerateResource.cache
+C:\Users\admin\Downloads\QuanLyMyPham\QuanLyMyPham_GUI\obj\Debug\net6.0-windows\QuanLyMyPham_GUI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\admin\Downloads\QuanLyMyPham\QuanLyMyPham_GUI\obj\Debug\net6.0-windows\QuanLyMyPham_GUI.AssemblyInfoInputs.cache
+C:\Users\admin\Downloads\QuanLyMyPham\QuanLyMyPham_GUI\obj\Debug\net6.0-windows\QuanLyMyPham_GUI.AssemblyInfo.cs
+C:\Users\admin\Downloads\QuanLyMyPham\QuanLyMyPham_GUI\obj\Debug\net6.0-windows\QuanLyMyPham_GUI.csproj.CoreCompileInputs.cache
+C:\Users\admin\Downloads\QuanLyMyPham\QuanLyMyPham_GUI\obj\Debug\net6.0-windows\QuanLyMy.6CA1FFA6.Up2Date
+C:\Users\admin\Downloads\QuanLyMyPham\QuanLyMyPham_GUI\obj\Debug\net6.0-windows\QuanLyMyPham_GUI.dll
+C:\Users\admin\Downloads\QuanLyMyPham\QuanLyMyPham_GUI\obj\Debug\net6.0-windows\refint\QuanLyMyPham_GUI.dll
+C:\Users\admin\Downloads\QuanLyMyPham\QuanLyMyPham_GUI\obj\Debug\net6.0-windows\QuanLyMyPham_GUI.pdb
+C:\Users\admin\Downloads\QuanLyMyPham\QuanLyMyPham_GUI\obj\Debug\net6.0-windows\QuanLyMyPham_GUI.genruntimeconfig.cache
+C:\Users\admin\Downloads\QuanLyMyPham\QuanLyMyPham_GUI\obj\Debug\net6.0-windows\ref\QuanLyMyPham_GUI.dll
+C:\Users\ThuNgan\OneDrive\Desktop\HDT\Nhóm14\QuanLyMyPham (1)\QuanLyMyPham_GUI\bin\Debug\net6.0-windows\DuLieuQuanLy.xml
+C:\Users\ThuNgan\OneDrive\Desktop\HDT\Nhóm14\QuanLyMyPham (1)\QuanLyMyPham_GUI\bin\Debug\net6.0-windows\QuanLyMyPham_GUI.exe
+C:\Users\ThuNgan\OneDrive\Desktop\HDT\Nhóm14\QuanLyMyPham (1)\QuanLyMyPham_GUI\bin\Debug\net6.0-windows\QuanLyMyPham_GUI.deps.json
+C:\Users\ThuNgan\OneDrive\Desktop\HDT\Nhóm14\QuanLyMyPham (1)\QuanLyMyPham_GUI\bin\Debug\net6.0-windows\QuanLyMyPham_GUI.runtimeconfig.json
+C:\Users\ThuNgan\OneDrive\Desktop\HDT\Nhóm14\QuanLyMyPham (1)\QuanLyMyPham_GUI\bin\Debug\net6.0-windows\QuanLyMyPham_GUI.dll
+C:\Users\ThuNgan\OneDrive\Desktop\HDT\Nhóm14\QuanLyMyPham (1)\QuanLyMyPham_GUI\bin\Debug\net6.0-windows\QuanLyMyPham_GUI.pdb
+C:\Users\ThuNgan\OneDrive\Desktop\HDT\Nhóm14\QuanLyMyPham (1)\QuanLyMyPham_GUI\bin\Debug\net6.0-windows\QuanLyMyPham_BLL.dll
+C:\Users\ThuNgan\OneDrive\Desktop\HDT\Nhóm14\QuanLyMyPham (1)\QuanLyMyPham_GUI\bin\Debug\net6.0-windows\QuanLyMyPham_DAL.dll
+C:\Users\ThuNgan\OneDrive\Desktop\HDT\Nhóm14\QuanLyMyPham (1)\QuanLyMyPham_GUI\bin\Debug\net6.0-windows\QuanLyMyPham_DTO.dll
+C:\Users\ThuNgan\OneDrive\Desktop\HDT\Nhóm14\QuanLyMyPham (1)\QuanLyMyPham_GUI\bin\Debug\net6.0-windows\QuanLyMyPham_BLL.pdb
+C:\Users\ThuNgan\OneDrive\Desktop\HDT\Nhóm14\QuanLyMyPham (1)\QuanLyMyPham_GUI\bin\Debug\net6.0-windows\QuanLyMyPham_DTO.pdb
+C:\Users\ThuNgan\OneDrive\Desktop\HDT\Nhóm14\QuanLyMyPham (1)\QuanLyMyPham_GUI\bin\Debug\net6.0-windows\QuanLyMyPham_DAL.pdb
+C:\Users\ThuNgan\OneDrive\Desktop\HDT\Nhóm14\QuanLyMyPham (1)\QuanLyMyPham_GUI\obj\Debug\net6.0-windows\QuanLyMyPham_GUI.csproj.AssemblyReference.cache
+C:\Users\ThuNgan\OneDrive\Desktop\HDT\Nhóm14\QuanLyMyPham (1)\QuanLyMyPham_GUI\obj\Debug\net6.0-windows\QuanLyMyPham_GUI.QuanLy.resources
+C:\Users\ThuNgan\OneDrive\Desktop\HDT\Nhóm14\QuanLyMyPham (1)\QuanLyMyPham_GUI\obj\Debug\net6.0-windows\QuanLyMyPham_GUI.csproj.GenerateResource.cache
+C:\Users\ThuNgan\OneDrive\Desktop\HDT\Nhóm14\QuanLyMyPham (1)\QuanLyMyPham_GUI\obj\Debug\net6.0-windows\QuanLyMyPham_GUI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ThuNgan\OneDrive\Desktop\HDT\Nhóm14\QuanLyMyPham (1)\QuanLyMyPham_GUI\obj\Debug\net6.0-windows\QuanLyMyPham_GUI.AssemblyInfoInputs.cache
+C:\Users\ThuNgan\OneDrive\Desktop\HDT\Nhóm14\QuanLyMyPham (1)\QuanLyMyPham_GUI\obj\Debug\net6.0-windows\QuanLyMyPham_GUI.AssemblyInfo.cs
+C:\Users\ThuNgan\OneDrive\Desktop\HDT\Nhóm14\QuanLyMyPham (1)\QuanLyMyPham_GUI\obj\Debug\net6.0-windows\QuanLyMyPham_GUI.csproj.CoreCompileInputs.cache
+C:\Users\ThuNgan\OneDrive\Desktop\HDT\Nhóm14\QuanLyMyPham (1)\QuanLyMyPham_GUI\obj\Debug\net6.0-windows\QuanLyMy.6CA1FFA6.Up2Date
+C:\Users\ThuNgan\OneDrive\Desktop\HDT\Nhóm14\QuanLyMyPham (1)\QuanLyMyPham_GUI\obj\Debug\net6.0-windows\QuanLyMyPham_GUI.dll
+C:\Users\ThuNgan\OneDrive\Desktop\HDT\Nhóm14\QuanLyMyPham (1)\QuanLyMyPham_GUI\obj\Debug\net6.0-windows\refint\QuanLyMyPham_GUI.dll
+C:\Users\ThuNgan\OneDrive\Desktop\HDT\Nhóm14\QuanLyMyPham (1)\QuanLyMyPham_GUI\obj\Debug\net6.0-windows\QuanLyMyPham_GUI.pdb
+C:\Users\ThuNgan\OneDrive\Desktop\HDT\Nhóm14\QuanLyMyPham (1)\QuanLyMyPham_GUI\obj\Debug\net6.0-windows\QuanLyMyPham_GUI.genruntimeconfig.cache
+C:\Users\ThuNgan\OneDrive\Desktop\HDT\Nhóm14\QuanLyMyPham (1)\QuanLyMyPham_GUI\obj\Debug\net6.0-windows\ref\QuanLyMyPham_GUI.dll

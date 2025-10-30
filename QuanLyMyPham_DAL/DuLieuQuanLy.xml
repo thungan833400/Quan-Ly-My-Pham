@@ -1,0 +1,212 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DuLieuQuanLy>
+
+	<DanhSachSanPham>
+		<SanPham>
+			<Loai>ChamSocDa</Loai>
+			<MaSP>SP01</MaSP>
+			<TenSP>Sữa rửa mặt</TenSP>
+			<TrongLuong>100</TrongLuong>
+			<GiaBan>95000</GiaBan>
+			<XuatXu>Nhật Bản</XuatXu>
+			<NgaySX>2024-05-15</NgaySX>
+			<LoaiDaPhuHop>Da nhạy cảm</LoaiDaPhuHop>
+			<CongDung>Làm sạch sâu</CongDung>
+		</SanPham>
+
+		<SanPham>
+			<Loai>ChamSocDa</Loai>
+			<MaSP>SP02</MaSP>
+			<TenSP>Kem dưỡng ẩm</TenSP>
+			<TrongLuong>200</TrongLuong>
+			<GiaBan>180000</GiaBan>
+			<XuatXu>Mỹ</XuatXu>
+			<NgaySX>2024-02-10</NgaySX>
+			<LoaiDaPhuHop>Da khô</LoaiDaPhuHop>
+			<CongDung>Cấp ẩm, phục hồi</CongDung>
+		</SanPham>
+
+		<SanPham>
+			<Loai>TrangDiem</Loai>
+			<MaSP>SP03</MaSP>
+			<TenSP>Son môi</TenSP>
+			<TrongLuong>30</TrongLuong>
+			<GiaBan>320000</GiaBan>
+			<XuatXu>Canada</XuatXu>
+			<NgaySX>2025-09-05</NgaySX>
+			<LoaiTrangDiem>Son kem</LoaiTrangDiem>
+			<MauSac>Đỏ nâu</MauSac>
+		</SanPham>
+
+		<SanPham>
+			<Loai>TrangDiem</Loai>
+			<MaSP>SP04</MaSP>
+			<TenSP>Kem nền</TenSP>
+			<TrongLuong>100</TrongLuong>
+			<GiaBan>120000</GiaBan>
+			<XuatXu>Pháp</XuatXu>
+			<NgaySX>2024-11-20</NgaySX>
+			<LoaiTrangDiem>Liquid</LoaiTrangDiem>
+			<MauSac>Light Beige</MauSac>
+		</SanPham>
+
+		<SanPham>
+			<Loai>ChongNang</Loai>
+			<MaSP>SP05</MaSP>
+			<TenSP>Kem chống nắng Beplain</TenSP>
+			<TrongLuong>50</TrongLuong>
+			<GiaBan>350000</GiaBan>
+			<XuatXu>Nhật Bản</XuatXu>
+			<NgaySX>2023-05-01</NgaySX>
+			<SPF>SPF 50+ PA++++</SPF>
+			<LoaiKem>Vật lý</LoaiKem>
+		</SanPham>
+
+		<SanPham>
+			<Loai>ChamSocDa</Loai>
+			<MaSP>SP06</MaSP>
+			<TenSP>Kem tẩy tế bào chết</TenSP>
+			<TrongLuong>150</TrongLuong>
+			<GiaBan>165000</GiaBan>
+			<XuatXu>Hàn Quốc</XuatXu>
+			<NgaySX>2025-08-10</NgaySX>
+			<LoaiDaPhuHop>Da dầu</LoaiDaPhuHop>
+			<CongDung>Làm sạch tế bào chết</CongDung>
+		</SanPham>
+
+		<SanPham>
+			<Loai>TrangDiem</Loai>
+			<MaSP>SP07</MaSP>
+			<TenSP>Phấn phủ kiềm dầu</TenSP>
+			<TrongLuong>90</TrongLuong>
+			<GiaBan>240000</GiaBan>
+			<XuatXu>Thái Lan</XuatXu>
+			<NgaySX>2025-03-01</NgaySX>
+			<LoaiTrangDiem>Powder</LoaiTrangDiem>
+			<MauSac>Natural</MauSac>
+		</SanPham>
+
+		<SanPham>
+			<Loai>ChongNang</Loai>
+			<MaSP>SP08</MaSP>
+			<TenSP>Xịt chống nắng Anessa</TenSP>
+			<TrongLuong>60</TrongLuong>
+			<GiaBan>420000</GiaBan>
+			<XuatXu>Nhật Bản</XuatXu>
+			<NgaySX>2025-07-30</NgaySX>
+			<SPF>SPF 50+ PA+++</SPF>
+			<LoaiKem>Xịt</LoaiKem>
+		</SanPham>
+
+		<SanPham>
+			<Loai>ChamSocDa</Loai>
+			<MaSP>SP09</MaSP>
+			<TenSP>Toner hoa cúc Kiehl's</TenSP>
+			<TrongLuong>250</TrongLuong>
+			<GiaBan>580000</GiaBan>
+			<XuatXu>Mỹ</XuatXu>
+			<NgaySX>2024-09-10</NgaySX>
+			<LoaiDaPhuHop>Mọi loại da</LoaiDaPhuHop>
+			<CongDung>Cân bằng độ ẩm</CongDung>
+		</SanPham>
+
+		<SanPham>
+			<Loai>TrangDiem</Loai>
+			<MaSP>SP10</MaSP>
+			<TenSP>Chuốt mascara Maybelline</TenSP>
+			<TrongLuong>20</TrongLuong>
+			<GiaBan>180000</GiaBan>
+			<XuatXu>Mỹ</XuatXu>
+			<NgaySX>2025-10-15</NgaySX>
+			<LoaiTrangDiem>Eye</LoaiTrangDiem>
+			<MauSac>Đen</MauSac>
+		</SanPham>
+	</DanhSachSanPham>
+
+	<DanhSachKhachHang>
+		<KhachHang>
+			<MaKH>KH01</MaKH>
+			<TenKH>Nguyễn Lê Vy</TenKH>
+			<SoDT>0969123456</SoDT>
+			<SanPhamMua>
+				<MatHang MaSP="SP01" SoLuong="1" DonGia="95000" />
+				<MatHang MaSP="SP03" SoLuong="2" DonGia="320000" />
+				<MatHang MaSP="SP04" SoLuong="1" DonGia="120000" />
+				<MatHang MaSP="SP05" SoLuong="1" DonGia="350000" />
+			</SanPhamMua>
+		</KhachHang>
+
+		<KhachHang>
+			<MaKH>KH02</MaKH>
+			<TenKH>Võ Huỳnh Thủy Tiên</TenKH>
+			<SoDT>0938123332</SoDT>
+			<SanPhamMua>
+				<MatHang MaSP="SP02" SoLuong="1" DonGia="180000" />
+				<MatHang MaSP="SP05" SoLuong="1" DonGia="350000" />
+			</SanPhamMua>
+		</KhachHang>
+
+		<KhachHang>
+			<MaKH>KH03</MaKH>
+			<TenKH>Trần Trọng Thắng</TenKH>
+			<SoDT>0975563221</SoDT>
+			<SanPhamMua>
+				<MatHang MaSP="SP04" SoLuong="1" DonGia="120000" />
+				<MatHang MaSP="SP05" SoLuong="1" DonGia="350000" />
+				<MatHang MaSP="SP01" SoLuong="2" DonGia="95000" />
+			</SanPhamMua>
+		</KhachHang>
+
+		<KhachHang>
+			<MaKH>KH04</MaKH>
+			<TenKH>Nông Như Nguyệt</TenKH>
+			<SoDT>0987214563</SoDT>
+			<SanPhamMua>
+				<MatHang MaSP="SP09" SoLuong="1" DonGia="580000" />
+				<MatHang MaSP="SP02" SoLuong="1" DonGia="180000" />
+			</SanPhamMua>
+		</KhachHang>
+
+		<KhachHang>
+			<MaKH>KH05</MaKH>
+			<TenKH>Võ Tấn Đạt</TenKH>
+			<SoDT>0912238745</SoDT>
+			<SanPhamMua>
+				<MatHang MaSP="SP07" SoLuong="2" DonGia="240000" />
+				<MatHang MaSP="SP03" SoLuong="1" DonGia="320000" />
+			</SanPhamMua>
+		</KhachHang>
+
+		<KhachHang>
+			<MaKH>KH06</MaKH>
+			<TenKH>Huỳnh Văn Chu</TenKH>
+			<SoDT>0907775566</SoDT>
+			<SanPhamMua>
+				<MatHang MaSP="SP05" SoLuong="1" DonGia="350000" />
+				<MatHang MaSP="SP06" SoLuong="1" DonGia="165000" />
+			</SanPhamMua>
+		</KhachHang>
+
+		<KhachHang>
+			<MaKH>KH07</MaKH>
+			<TenKH>Nguyễn Thu Ngân</TenKH>
+			<SoDT>0974553322</SoDT>
+			<SanPhamMua>
+				<MatHang MaSP="SP08" SoLuong="1" DonGia="420000" />
+				<MatHang MaSP="SP10" SoLuong="2" DonGia="180000" />
+			</SanPhamMua>
+		</KhachHang>
+
+		<KhachHang>
+			<MaKH>KH08</MaKH>
+			<TenKH>Vũ Thế Quang</TenKH>
+			<SoDT>0938124455</SoDT>
+			<SanPhamMua>
+				<MatHang MaSP="SP01" SoLuong="1" DonGia="95000" />
+				<MatHang MaSP="SP09" SoLuong="1" DonGia="580000" />
+				<MatHang MaSP="SP03" SoLuong="1" DonGia="320000" />
+			</SanPhamMua>
+		</KhachHang>
+	</DanhSachKhachHang>
+
+</DuLieuQuanLy>
